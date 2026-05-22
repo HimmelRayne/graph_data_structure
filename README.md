@@ -1,8 +1,12 @@
 # graph_data_structure
 This code reserved for my exercise, feel free to use it
+
 Muhammad Ridwan Kurniawan | 24106050043
+
 Link Video: https://youtu.be/0r68Sp2Lkyg
+
 AI yang digunakan: Gemini PRO AI
+
 Prompt:
 Buat program Graph menggunakan Java dan Python secara terpisah dengan konsep Graph Data Structure berbasis Adjacency Matrix atau Adjacency List. Program wajib menggunakan menu interaktif berbasis terminal/console.
 
